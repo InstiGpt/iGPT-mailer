@@ -1,0 +1,34 @@
+# Environment Variables
+.env
+Backend/.env
+Frontend/.env
+email_generation/.env
+
+# Node Modules
+node_modules/
+Backend/node_modules/
+Frontend/node_modules/
+**/node_modules/
+
+# OS/System files
+.DS_Store
+Thumbs.db
+
+# Databases (Local only)
+*.sqlite
+database.sqlite
+**/*.sqlite
+
+# Build folders
+dist/
+dist-ssr/
+*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Uploads
+**/uploads/*
+!**/uploads/.gitkeep
